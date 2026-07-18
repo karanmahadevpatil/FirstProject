@@ -1,0 +1,69 @@
+.footer {
+    background-color: #fafcfc;
+    padding: 50px 0 20px;
+    margin-top: 50px;
+}
+
+.footer ul li:hover {
+    color: #ff3f6c;
+}
+
+
+.footer i:hover {
+    color: #ff3f6c;
+}
+
+
+/* Mobile Responsive */
+
+@media (max-width: 768px) {
+
+    .footer {
+        text-align: center;
+    }
+
+    .footer .col-md-3 {
+        margin-bottom: 30px;
+    }
+
+    .footer .d-flex {
+        justify-content: center;
+    }
+
+    .footer button {
+        width: 100%;
+    }
+}
+
+/* //Css for Banner */
+.carousel-item img {
+    width: 100%;
+    height: 550px;
+    /* object-fit: cover; */
+}
+
+@media (max-width: 768px) {
+    .carousel-item img {
+        height: 220px;
+    }
+}
+
+/* MEN page */
+.sidebar{
+    min-height:100vh;
+    background:#fff;
+    border-right:1px solid #ddd;
+}
+
+@media (max-width:991px){
+
+    .sidebar{
+        min-height:auto;
+        border-right:none;
+        border-bottom:1px solid #ddd;
+    }
+
+    .list-group-item{
+        text-align:center;
+    }
+}
