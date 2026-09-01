@@ -16,7 +16,8 @@ import Home1 from './pages/Home1';
 import Login from './pages/Profile/Login';
 import Wishlist from './pages/Wishlist';
 import Bag from './pages/Bag';
-import Maindashboard from './pages/Men/Maindashboard';
+import MenMaindashboard from './pages/Men/Maindashboard';
+import WomenMaindashboard from './pages/Women/Maindashboard';
 import Register from './pages/Profile/Register';
 
 import Profile from './pages/Profile/Profile';
@@ -31,7 +32,6 @@ function App() {
 
       <Routes>
         <Route path="/" element={<Home />} />
-        <Route path="/Women" element={<Women />} />
         <Route path="/Kids" element={<Kids />} />
         <Route path="/Beauty" element={<Beauty />} />
         <Route path="/Home1" element={<Home1 />} />
@@ -45,11 +45,15 @@ function App() {
 
 
         <Route path="/Men" element={<Men />}>
-          <Route index element={<Maindashboard />} />
+          <Route index element={<MenMaindashboard />} />
           {/* <Route path="brand" element={<Brand />} /> */}
           {/* <Route path="category" element={<Category />} />
           <Route path="price" element={<Price />} />
           <Route path='discount' element={<Discount/>}/> */}
+        </Route>
+
+        <Route path="/Women" element={<Women />}>
+          <Route index element={<WomenMaindashboard />} />
         </Route>
 
       </Routes>
